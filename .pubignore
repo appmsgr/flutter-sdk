@@ -1,0 +1,19 @@
+# Lock files (pub regenerates these for consumers)
+pubspec.lock
+example/pubspec.lock
+
+# Example platform build artifacts / generated project folders
+example/build/
+example/.dart_tool/
+example/ios/
+example/android/
+example/macos/
+example/linux/
+example/windows/
+example/web/
+
+# Editor / tool caches
+.idea/
+.vscode/
+.dart_tool/
+build/

@@ -1,0 +1,34 @@
+name: appmsgr_example
+description: Example Flutter app demonstrating AppMsgr SDK usage
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # AppMsgr SDK (local path for development)
+  appmsgr_flutter:
+    path: ../
+
+  # UI
+  flutter_hooks: ^0.20.5
+
+  # State management
+  riverpod: ^2.5.1
+  flutter_riverpod: ^2.5.1
+
+  # Navigation
+  go_router: ^14.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true

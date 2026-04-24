@@ -1,0 +1,62 @@
+name: appmsgr_flutter
+description: Official Flutter SDK for AppMsgr chat infrastructure. Provides REST API client and GraphQL subscriptions for real-time messaging.
+version: 2.1.2
+homepage: https://appmsgr.com
+repository: https://github.com/appmsgr/flutter-sdk
+documentation: https://docs.appmsgr.com/flutter-sdk
+issue_tracker: https://github.com/appmsgr/flutter-sdk/issues
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP client
+  http: ^1.1.0
+
+  # GraphQL client
+  graphql_flutter: ^5.2.1
+
+  # JSON serialization
+  json_annotation: ^4.9.0
+
+  # Retry logic
+  retry: ^3.1.2
+
+  # Connectivity checking
+  connectivity_plus: ^6.1.5
+
+  # Local storage for offline queue
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Logging
+  logger: ^2.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code generation
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+
+  # Testing
+  mockito: ^5.4.4
+  faker: ^2.1.0
+
+  # Linting
+  flutter_lints: ^6.0.0
+
+# Publishing configuration (remove to publish to pub.dev)
+# publish_to: none
+
+topics:
+  - chat
+  - messaging
+  - gaming
+  - real-time
+  - graphql

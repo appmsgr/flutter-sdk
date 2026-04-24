@@ -1,0 +1,10 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Security: ban bare print() in library code — route through config.logger instead.
+    avoid_print: true
+    # Consistency: internal imports should be relative.
+    prefer_relative_imports: true
+    # Code hygiene.
+    unawaited_futures: true

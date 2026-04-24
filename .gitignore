@@ -1,0 +1,30 @@
+# Build outputs
+.dart_tool/
+.packages
+build/
+
+# Flutter/Dart
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# Coverage
+coverage/
+.test_coverage.dart
+
+# OS
+.DS_Store
+Thumbs.db
