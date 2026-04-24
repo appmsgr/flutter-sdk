@@ -28,13 +28,15 @@ void main() {
     test('sendMessage returns Message on success', () async {
       final responseBody = '''
       {
-        "id": "msg-123",
-        "channel_id": "channel-456",
-        "sender_id": "user-789",
-        "sender_username": "TestUser",
-        "content": "Hello World",
-        "created_at": "2025-11-07T10:00:00Z",
-        "updated_at": "2025-11-07T10:00:00Z"
+        "message": {
+          "id": "msg-123",
+          "channel_id": "channel-456",
+          "sender_id": "user-789",
+          "sender_username": "TestUser",
+          "content": "Hello World",
+          "created_at": "2025-11-07T10:00:00Z",
+          "updated_at": "2025-11-07T10:00:00Z"
+        }
       }
       ''';
 

@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mockito/annotations.dart';
 import 'package:mockito/mockito.dart';
@@ -50,10 +52,7 @@ void main() {
         any,
         headers: anyNamed('headers'),
         body: anyNamed('body'),
-      )).thenAnswer((_) async => http.Response(
-            '${mailJson.toString().replaceAll('{', '{"').replaceAll(': ', '": "').replaceAll(', ', '", "').replaceAll('}', '"}')}',
-            201,
-          ));
+      )).thenAnswer((_) async => http.Response(jsonEncode(mailJson), 201));
 
       // Act
       final mail = await mailService.sendMail(
@@ -100,10 +99,7 @@ void main() {
       when(mockClient.get(
         any,
         headers: anyNamed('headers'),
-      )).thenAnswer((_) async => http.Response(
-            '${mockResponse.toString()}',
-            200,
-          ));
+      )).thenAnswer((_) async => http.Response(jsonEncode(mockResponse), 200));
 
       // Act
       final mailPage = await mailService.getInbox(
@@ -141,10 +137,7 @@ void main() {
       when(mockClient.get(
         any,
         headers: anyNamed('headers'),
-      )).thenAnswer((_) async => http.Response(
-            '${mockResponse.toString()}',
-            200,
-          ));
+      )).thenAnswer((_) async => http.Response(jsonEncode(mockResponse), 200));
 
       // Act
       final mail = await mailService.getMailById(
@@ -180,10 +173,7 @@ void main() {
         any,
         headers: anyNamed('headers'),
         body: anyNamed('body'),
-      )).thenAnswer((_) async => http.Response(
-            '${mockResponse.toString()}',
-            200,
-          ));
+      )).thenAnswer((_) async => http.Response(jsonEncode(mockResponse), 200));
 
       // Act
       final response = await mailService.claimAttachments(
@@ -208,10 +198,7 @@ void main() {
       when(mockClient.get(
         any,
         headers: anyNamed('headers'),
-      )).thenAnswer((_) async => http.Response(
-            '${mockResponse.toString()}',
-            200,
-          ));
+      )).thenAnswer((_) async => http.Response(jsonEncode(mockResponse), 200));
 
       // Act
       final unreadCount = await mailService.getUnreadCount(
